@@ -1,0 +1,96 @@
+steelpan = {
+    \myVocalsStuff
+\mymark "Intro" #1
+    r1 |
+    r1 |
+    r1 |
+    r1 |
+    r1 |
+    r1 |
+    r1 |
+    r1 |
+    r1 |
+    r1 |
+\mymark "Verse" #11
+    r4 e'8 e' e'4 r |
+    r4 e'8 e' e'4 r |
+    r4 e'8 e'16 e' g'8 g'4 r8 |
+    c'8 e'16 e' c'8 c' c'4 r |
+    r8. c'16 e'8 e' e' e'4 r8 |
+    r4 d'16 c' e'4. r4 |
+    r8 e'16 e' g' g'8. g'16 c'8. r4 |
+    r16 e' e' e' g' c'8. c'4 r16 c' c' g |
+\mymark "Chorus" #19
+    e'1~ |
+    e'1 |
+    c'2 r |
+    r2. g'16 g' g' a' |
+    e'1~ |
+    e'2. r8 g'~ |
+    g'2. r4 |
+    r2. r8 e' |
+\mymark "Verse" #27
+    r4 e'8 e' e'4 r |
+    r8. c'16 e'8 e' e'4 r |
+    r8. e'16 e' e' e' e' g' g' g'4 e'16 e' |
+    e'16 e' g' g' g'4 r c' |
+    r4 e'8 e' e' e'16 e'8. r8 |
+    r4 g'16 e' a'4. g'8 r |
+    r8 g'16 g' c'' c''8. c''16 a'8. r4 |
+    r16 g' g' g' c'' c''8. c''4 r16 g' g' g' |
+\mymark "Chorus" #35
+    e'1~ |
+    e'2. r8 c'~ |
+    c'2 r |
+    r2. g'16 g' g' a' |
+    e'1~ |
+    e'2. r8 g'~ |
+    g'2. r4 |
+    r2. c''16 c'' c'' c'' |
+\mymark "Bridge" #43
+    r8 c''4 r2 r8 |
+    r2 r8 g'8. g'16 g' a' |
+    r8 e'4 r2 r8 |
+    r2 r8 g' c''16 c'' c'' a' |
+    r4 e'' r2 |
+    r2. e'16 g' g' g' |
+    d'8 r2. r8 |
+    r2. r8 d' |
+\mymark "Verse" #51
+    r4 e'8 e' e'4 r |
+    r4 e'8 e' e'4 r |
+    r4 r16 e' e' g' g'8 e'16 g'8. r8 |
+    e'16 e'8. e'16 c'8. c'4. a8 |
+    r4 e'8 e' g' g'4 r8 |
+    r4 g'8 e' a'4 r |
+    r8 g'16 g'8 c''16 c''8 c'' r4 c''8 |
+    r16 g' a' g' c'' c''8. c''8 r8. g'16 a' c'' |
+\mymark "Chorus" #59
+    e'1~ |
+    e'2. r8 c'~ |
+    c'2 r |
+    r2 r8 g' g'16 g' a'8 |
+    e'1~ |
+    e'2. r8 c'~ |
+    c'2 r |
+    r2. a'16 a' a' g' |
+\mymark "Bridge" #67
+    r8 e''4 r2 r8 |
+    r2. g'16 g' g' a' |
+    r8 e'4 r2 r8 |
+    r2 r8 c'' a' c'' |
+    r8 e''4 r2 r8 |
+    r4. c''4 a'8 c''4 |
+    r8 e'4 r2 r8 |
+    r2. e'8 e' |
+\mymark "Outro" #75
+    e'8 e'2. c'8~ |
+    c'2 r4 r16 g' g' a' |
+    r8 e'2. c'8~ |
+    c'2 r4 r16 c' c' a |
+    r4. e'2 r8 |
+    g'2 r4 r16 c' c' a |
+    r4. e'2 r8 |
+    r4 c'2 r4 |
+    r1 |
+}

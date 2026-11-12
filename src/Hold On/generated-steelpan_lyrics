@@ -1,0 +1,96 @@
+steelpanLyrics = \new Lyrics \lyricmode {
+    \myVocalsStuff
+\mymark "Intro" #1
+    \skip1 |
+    \skip1 |
+    "(C)"1 |
+    "(C)"1 |
+    "(C)"1 |
+    "(C)"1 |
+    "(C)"1 |
+    "(C)"1 |
+    "(C)"1 |
+    "(C)"1 |
+\mymark "Verse" #11
+    "(C)"4 "Bless"8 "my" "heart"4 \skip4 |
+    "(C)"4 "Bless"8 "my" "soul"4 \skip4 |
+    "(C)"4 "Didn't"8 "think"16 "I'd" "make"8 "it"4 \skip8 |
+    "(C)to"8 "twen-"16 "-ty" "two"8 "years" "old"4 \skip4 |
+    "(C)"8 \skip16 "There"16 "must"8 "be" "some-" "-one"4 \skip8 |
+    "(C)"4 "up"16 "a-" "-bove"4. \skip4 |
+    "(C)"8 "say-"16 "-ing" "come" "on"8. "Brit-"16 "-tany"8. \skip4 |
+    "(C)"16 "you" "got" "to" "come" "on"8. "up"4 \skip16 "You"16 "got" "to" |
+\mymark "Chorus" #19
+    "(C)hold"1 |
+    "(C)"1 |
+    "(C)on"2 \skip2 |
+    "(C)"2 \skip4 "Yeah"16 "you" "got" "to" |
+    "(C)hold"1 |
+    "(C)"2. \skip8 "on"8 |
+    "(C)"2. \skip4 |
+    "(C)"2 \skip4. "So,"8 |
+\mymark "Verse" #27
+    "(C)"4 "bless"8 "my" "heart"4 \skip4 |
+    "(C)"8 \skip16 "and"16 "bless"8 "yours" "too"4 \skip4 |
+    "(C)"8 \skip16 "I"16 "don't" "know" "where" "I'm" "gon-" "-na" "go"4 "don't"16 "know" |
+    "(C)what"16 "I'm" "gon-" "-na" "do"4 \skip4 "Well,"4 |
+    "(C)"4 "must"8 "be" "some-" "-bo-"16 "-dy"8. \skip8 |
+    "(C)"4 "up"16 "a-" "-bove"4. \skip4 |
+    "(C)"8 "say-"16 "-ing" "come" "on"8. "Brit-"16 "-tany"8. \skip4 |
+    "(C)"16 "you" "got" "to" "come" "on"8. "up"4 \skip16 "You"16 "got" "to" |
+\mymark "Chorus" #35
+    "(C)hold"1 |
+    "(C)"2. \skip8 "on"8 |
+    "(C)"2 \skip2 |
+    "(C)"2 \skip4 "Yeah"16 "you" "got" "to" |
+    "(C)hold"1 |
+    "(C)"2. \skip8 "on"8 |
+    "(C)"2. \skip4 |
+    "(C)"2 \skip4 "Yeah"16 "you" "got" "to" |
+\mymark "Bridge" #43
+    "(C)"8 "wait"4 \skip2 \skip8 |
+    "(C)"2 "(F)"8 "Hey" \skip16 "you"16 "got" "to" |
+    "(C)"8 "wait"4 \skip2 \skip8 |
+    "(C)"2 "(F)"8 "But" "I"16 "don't" "wan-" "-na" |
+    "(C)"4 "wait" \skip2 |
+    "(C)"2 "(F)"4 "I"16 "don't" "wan-" "-na" |
+    "(C)wait"8 \skip2. \skip8 |
+    "(C)"2 \skip4. "So,"8 |
+\mymark "Verse" #51
+    "(C)"4 "bless"8 "my" "heart"4 \skip4 |
+    "(C)"4 "bless"8 "my" "mind"4 \skip4 |
+    "(C)"4 \skip16 "I"16 "got" "so" "much"8 "to"16 "do"8. \skip8 |
+    "(C)I"16 "ain't"8. "got"16 "much"8. "time"4. "So,"8 |
+    "(C)"4 "must"8 "be" "some-" "-one"4 \skip8 |
+    "(C)"4 "up"8 "a-" "-bove"4 \skip4 |
+    "(C)"8 "say-"16 "-ing"8 "come"16 "on"8 "girl" \skip4 "yeah"8 |
+    "(C)"16 "you" "got" "to" "get" "back"8. "up"8 \skip8. "you"16 "got" "to" |
+\mymark "Chorus" #59
+    "(C)hold"1 |
+    "(C)"2. \skip8 "on"8 |
+    "(C)"2 \skip2 |
+    "(C)"2 \skip8 "Yeah"8 "you"16 "got" "to"8 |
+    "(C)hold"1 |
+    "(C)"2. \skip8 "on"8 |
+    "(C)"2 \skip2 |
+    "(C)"2 \skip4 "Yeah"16 "you" "got" "to" |
+\mymark "Bridge" #67
+    "(C)"8 "wait"4 \skip2 \skip8 |
+    "(C)"2 "(F)"4 "I"16 "don't" "wan-" "-na" |
+    "(C)"8 "wait"4 \skip2 \skip8 |
+    "(C)"2 "(F)"8 "Well" "I" "won't" |
+    "(C)"8 "wait"4 \skip2 \skip8 |
+    "(C)"4 \skip8 "(F)No"4 "I"8 "won't"4 |
+    "(C)"8 "wait"4 \skip2 \skip8 |
+    "(C)"2 \skip4 "You"8 "got" |
+\mymark "Outro" #75
+    "(C)to"8 "hold"2. "on"8 |
+    "(C)"2 \skip4 \skip16 "you"16 "got" "to" |
+    "(C)"8 "hold"2. "on"8 |
+    "(C)"2 \skip4 \skip16 "you"16 "got" "to" |
+    "(C)"4 \skip8 "hold"2 \skip8 |
+    "(C)on"2 \skip4 \skip16 "you"16 "got" "to" |
+    "(C)"4 \skip8 "hold"2 \skip8 |
+    "(C)"4 "on"2 \skip4 |
+    "(C)"1 |
+}
