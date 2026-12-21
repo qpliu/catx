@@ -1,0 +1,94 @@
+vocals = {
+    \myVocalsStuff
+\mymark "Verse" #1
+    cis''8 d'' cis'' gis''4. fis''4 |
+    cis''8 b' a' cis''4. r4 |
+    cis''8 d'' cis'' gis''4. fis''4 |
+    cis''8. b'16 a'4 r2 |
+    cis''8 d'' cis'' gis''4. fis''4 |
+    cis''8 b' a' cis''4. r4 |
+    cis''8 d'' cis'' gis''4 fis'' e''8 |
+    cis''8. b'16 a'4 r2 |
+\mymark "Pre-Chorus" #9
+    r2 r8 fis'' cis'' e''~ |
+    e''4 fis''8 cis''16 b' a'4 r |
+    r2 r8 fis'' cis'' e''~ |
+    e''4 fis''8 cis''16 b' a'4 r |
+    r1 |
+    r1 |
+\mymark "Chorus" #15
+    a'4 fis'' e'' cis''8 a' |
+    b'8 cis'' b' a' fis'4 e' |
+    r4 fis'' e'' cis''8 a' |
+    b'8 cis'' b' a' b'4 r |
+    fis'4 gis' a' b'8 cis'' |
+    fis'8 fis' e' e' fis'16 a' a'4 r8 |
+    a'4 fis'' e''8 cis''4 a'8~ |
+    a'8 r2. r8 |
+\mymark "Interlude" #23
+    r1 |
+    r1 |
+    r1 |
+    r1 |
+\mymark "Verse" #27
+    cis''8 d'' cis'' gis''4. fis''4 |
+    cis''8 b' a' cis''4. cis''4 |
+    cis''8 d'' cis'' gis''4. fis''4 |
+    cis''8. b'16 a'4 r2 |
+    cis''8 d'' cis'' gis''4. fis''4 |
+    cis''8 b' a' cis''4. r4 |
+    cis''8 b' a' e''4 fis'' cis''8~ |
+    cis''4 r2. |
+\mymark "Pre-Chorus" #35
+    r2 r8 fis'' cis'' e''~ |
+    e''4 fis''8 cis''16 b' a'4 r |
+    r2 r8 e'' fis'' a''~ |
+    a''4 fis''8 a'' fis''4 r |
+    r1 |
+    r1 |
+\mymark "Chorus" #41
+    a'4 fis'' e'' cis''8 a' |
+    b'8 cis'' b' a' fis'4 e' |
+    r4 fis'' e'' cis''8 a' |
+    b'8 cis'' b' a' b'4 r |
+    fis'4 gis' a' b'8 cis'' |
+    fis'8 fis' e' e' fis'16 a' a'4 r8 |
+    a'4 fis'' e''8 cis''4 a'8~ |
+    a'8 r2. r8 |
+    a'4 fis'' e''8 cis''4 a'8~ |
+    a'8 r2. r8 |
+\mymark "Bridge" #51
+    a'4 a' a'16 a'8 a'16 a'8 r |
+    a'16 a' a'8 a' b'16 cis''8 b' a'16 a'8 r |
+    a'4 a' a'16 a' a' a'8. r8 |
+    a'8 a' a' a'16 b' cis''8 b' a' r |
+    a'8 a' a' fis'16 a'8 a'8. a'8 r |
+    a'16 a' a' a' a'8 a'16 b' cis''8 b' a' r |
+    a'16 a' a' a' a' a' a' a' a' a' a' a' a'8 r |
+    a'16 a' a' a' a'8 a'16 b' cis''8 d'' e'' fis'' |
+\mymark "Solo" #59
+    gis''4. fis''4 e'' d''8 |
+    cis''4 d''8 a'4. r4 |
+    r1 |
+    r1 |
+    r1 |
+    r1 |
+    r1 |
+    r1 |
+\mymark "Chorus" #67
+    a'4 fis'' e'' cis''8 a' |
+    b'8 cis'' b' a' fis'4 e' |
+    r4 fis'' e'' cis''8 a' |
+    b'8 cis'' b' a' b'4 r |
+    fis'4 gis' a' b'8 cis'' |
+    cis''8 cis'' b' b' b'16 a' a'4 r8 |
+    a'4 fis'' e''8 cis''4 a'8~ |
+    a'8 r2. r8 |
+\mymark "Outro" #75
+    a'4 fis'' e''8 cis''4 a'8~ |
+    a'8 r2. r8 |
+    a'4 fis'' e''8 cis''4 a'8~ |
+    a'8 r2. r8 |
+    a'4 fis'' e''8 cis''4 a'8~ |
+    a'8 r2. r8 |
+}

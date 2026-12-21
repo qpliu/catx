@@ -1,0 +1,94 @@
+vocalsLyrics = \new Lyrics \lyricmode {
+    \myVocalsStuff
+\mymark "Verse" #1
+    "(F#)What's"8 "with" "these" "ho-"4. "-mies"4 |
+    "(F#)dis-"8 "-sing" "my" "girl" \skip2 |
+    "(A)Why"8 "do" "they" "got-"4. "-ta"4 |
+    "(A)front"8. \skip2. \skip16 |
+    "(F#)What"8 "did" "we" "e-"4. "-ver"4 |
+    "(F#)do"8 "to" "these" "guys" \skip2 |
+    "(A)that"8 "made" "them" "so"4 "vi-" "-o-"8 |
+    "(A)-lent"8. \skip2. \skip16 |
+\mymark "Pre-Chorus" #9
+    "(D)"4 \skip4. "But"8 "you" "know" |
+    "(C#)"4 "I'm"8 "yours"16 \skip16 "(F#)"4 \skip4 |
+    "(D)"4 \skip4. "And"8 "I" "know" |
+    "(C#)"4 "you're"8 "mine"16 \skip16 "(F#)"4 \skip4 |
+    "(D)"1 |
+    "(A)"1 |
+\mymark "Chorus" #15
+    "(A)Ooh"4 "ee" "ooh" "I"8 "look" |
+    "(F#)just"8 "like" "Bud-" "-dy" "(E)Hol-"4 "-ly" |
+    "(A)"4 "Oh" "oh" "and"8 "you're" |
+    "(F#)Ma-"8 "-ry" "Ty-" "-ler" "(E)Moore"4 \skip4 |
+    "(F#)I"4 "don't" "care" "what"8 "they" |
+    "(D)say"8 "a-" "(E)-bout" "us" "(A)a-"16 "-ny-" "-way"4 \skip8 |
+    "(A)I"4 "(D)don't" "(E)care"8 "'bout"4 "that"8 |
+    "(A)"8 \skip2. \skip8 |
+\mymark "Interlude" #23
+    "(F#)"1 |
+    "(F#)"1 |
+    "(A)"1 |
+    "(A)"1 |
+\mymark "Verse" #27
+    "(F#)Don't"8 "you" "e-" "-ver"4. "fear"4 |
+    "(F#)I'm"8 "al-" \skip8 "-ways"8 \skip4 "near"4 |
+    "(A)I"8 "know" "that" "you"4. "need"4 |
+    "(A)help"8. \skip2. \skip16 |
+    "(F#)Your"8 "tongue" "is" "twist-"4. "-ed"4 |
+    "(F#)your"8 "eyes" "are" "slit" \skip2 |
+    "(A)You"8 "need" "a" "guar-"4 "-di-" "-an"8 |
+    "(A)"4 \skip2. |
+\mymark "Pre-Chorus" #35
+    "(D)"4 \skip4. "And"8 "you" "know" |
+    "(C#)"4 "I'm"8 "yours"16 \skip16 "(F#)"4 \skip4 |
+    "(D)"4 \skip4. "And"8 "I" "know" |
+    "(C#)"4 "you're"8 "mine" "(F#)"4 \skip4 |
+    "(D)"1 |
+    "(A)"1 |
+\mymark "Chorus" #41
+    "(A)Ooh"4 "ee" "ooh" "I"8 "look" |
+    "(F#)just"8 "like" "Bud-" "-dy" "(E)Hol-"4 "-ly" |
+    "(A)"4 "Oh" "oh" "and"8 "you're" |
+    "(F#)Ma-"8 "-ry" "Ty-" "-ler" "(E)Moore"4 \skip4 |
+    "(F#)I"4 "don't" "care" "what"8 "they" |
+    "(D)say"8 "a-" "(E)-bout" "us" "(A)a-"16 "-ny-" "-way"4 \skip8 |
+    "(A)I"4 "(D)don't" "(E)care"8 "'bout"4 "that"8 |
+    "(A)"8 \skip2. \skip8 |
+    "(A)I"4 "(D)don't" "(E)care"8 "'bout"4 "that"8 |
+    "(A)"8 \skip2. \skip8 |
+\mymark "Bridge" #51
+    "(F#)Bang"4 "bang" "knock"16 "on"8 "the"16 "door"8 \skip8 |
+    "(A)'no-"16 "-ther" "big"8 "bang" "you're"16 "down"8 "on" "the"16 "floor"8 \skip8 |
+    "(F#)Oh"4 "no" "what"16 "do" "we" "do" \skip4 |
+    "(A)don't"8 "look" "now" "but"16 "I" "lost"8 "my" "shoe" \skip8 |
+    "(F#)I"8 "can't" "run" "and"16 "I"8 "can't"8. "kick"8 \skip8 |
+    "(A)what's"16 "the" "mat-" "-ter" "now"8 "are"16 "you" "feel-"8 "-ing" "sick" \skip8 |
+    "(F#)what's"16 "the" "mat-" "-ter" "what's" "the" "mat-" "-ter" "what's" "the" "mat-" "-ter" "you"8 \skip8 |
+    "(A)what's"16 "the" "mat-" "-ter" "babe"8 "are"16 "you" "feel-"8 "-ing" "blue" "oh" |
+\mymark "Solo" #59
+    "oh"4. "oh"4 "oh" "oh"8 |
+    "oh"4 "oh"8 "oh" \skip2 |
+    \skip1 |
+    \skip1 |
+    \skip1 |
+    \skip1 |
+    \skip1 |
+    \skip1 |
+\mymark "Chorus" #67
+    "(A)Ooh"4 "ee" "ooh" "I"8 "look" |
+    "(F#)just"8 "like" "Bud-" "-dy" "(E)Hol-"4 "-ly" |
+    "(A)"4 "Oh" "oh" "and"8 "you're" |
+    "(F#)Ma-"8 "-ry" "Ty-" "-ler" "(E)Moore"4 \skip4 |
+    "(F#)I"4 "don't" "care" "what"8 "they" |
+    "(D)say"8 "a-" "(E)-bout" "us" "(A)a-"16 "-ny-" "-way"4 \skip8 |
+    "(A)I"4 "(D)don't" "(E)care"8 "'bout"4 "that"8 |
+    "(A)"8 \skip2. \skip8 |
+\mymark "Outro" #75
+    "(A)I"4 "(D)don't" "(E)care"8 "'bout"4 "that"8 |
+    "(A)"8 \skip2. \skip8 |
+    "(A)I"4 "(D)don't" "(E)care"8 "'bout"4 "that"8 |
+    "(A)"8 \skip2. \skip8 |
+    "(A)I"4 "(D)don't" "(E)care"8 "'bout"4 "that"8 |
+    "(A)"8 \skip4. "(F#)"8 \skip4. |
+}
