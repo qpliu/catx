@@ -1,0 +1,76 @@
+steelpanLyrics = \new Lyrics \lyricmode {
+    \myVocalsStuff
+    \tripletFeel 8  {
+        \skip1 |
+\mymark "Intro" #2
+        "(F)"2 "(G)" |
+        "(C)"1 |
+\mymark "Verse" #4
+        "(C)"4 "Peo-"8 "-ple" "came"2 |
+        "(C)"4 "There"8 "were" "greet-" "-ings"4. |
+        "(C)"4 "And"8 "a" "whole"4. "lot"8 |
+        "(C)"8 "of" "eat-" "-ing" "(G)"2 |
+        "(G)"1 |
+        "(G)"4 "There"8 "were" "kids"2 |
+        "(G)"4 "with"8 "new" "toys"2 |
+        "(G)"4 "made"8 "a" "whole"4. "lot"8 |
+        "(G)"8 "of" \skip8 "noise"8 "(C)"2 |
+        "(C)"1 |
+        "(C)"4 "And"8 "there" "was"2 |
+        "(C)"4 "re-"8 "-u-" "-nit-" "-ings"4. |
+        "(C)"4 "And"8 "a" "whole"4. "lot"8 |
+        "(C)"8 "of" "fight-" "-ing" "(G)"2 |
+        "(G)"1 |
+        "(G)"4 "There"8 "was" "cheer"2 |
+        "(G)"4 "There"8 "was" "drink-" "-ing"4. |
+        "(G)"4 "And"8 "a" "whole"4. "lot"8 |
+        "(G)"8 "of" "sing-" "-ing" "(C)"2 |
+        "(C)"1 |
+\mymark "Pre-Chorus" #24
+        "(D)"4 "Then"8 "they" "all"4 "went" |
+        "(G)home"2 \skip4 "It's"8 "the" |
+\mymark "Chorus" #26
+        "(C)day"4. "af-"4 "-ter"8 "Christ-"4 |
+        "(C)-mas"2 \skip4 "in"8 "this" |
+        "(F)qui-"2 "-et" |
+        "(G)room"2 \skip4 "But what"8 \skip8 |
+        "(G)all"4. "of"4 "the"8 "gifts"4 |
+        "(G)missed"2 \skip8 "is"8 "that" "I" |
+        "(C)still"2 "miss" |
+        "(C)you"2 \skip2 |
+        "(F)"2 "(G)" |
+        "(C)"1 |
+\mymark "Verse" #36
+        "(C)"4 "And"8 "there" "were"2 |
+        "(C)"4 "lots"8 "of" "pre-" "-sents"4. |
+        "(C)"4 "ex-"8 "-changed"4. "in"4 |
+        "(C)"8 "the" "bed-" "-lam" "(G)"2 |
+        "(G)"1 |
+        "(G)"4 "There"8 "was" "wine"2 |
+        "(G)"4 "We"8 "im-" "-bibed"2 |
+        "(G)"4 "late"8 "in-"4. "-to"4 |
+        "(G)"8 "the" \skip8 "night"8 "(C)"2 |
+        "(C)"1 |
+\mymark "Pre-Chorus" #46
+        "(D)"4 "Then"8 "they" "all"4 "went" |
+        "(G)home"2 \skip4 "It's"8 "the" |
+\mymark "Chorus" #48
+        "(C)day"4. "af-"4 "-ter"8 "Christ-"4 |
+        "(C)-mas"2 \skip4 "in"8 "this" |
+        "(F)qui-"2 "-et" |
+        "(G)room"2 \skip4 "But what"8 \skip8 |
+        "(G)all"4. "of"4 "the"8 "gifts"4 |
+        "(G)missed"2 \skip8 "is"8 "that" "I" |
+        "(C)still"2 "miss" |
+        "(C)you"2 \skip4 "It's"8 "the" |
+\mymark "Outro" #56
+        "(C)day"4. "af-"4 "-ter"8 "Christ-"4 |
+        "(C)-mas"2 \skip4 "in"8 "this" |
+        "(F)qui-"2 "-et" |
+        "(G)room"2 \skip4 "But what"8 \skip8 |
+        "(G)all"4. "of"4 "the"8 "gifts"4 |
+        "(G)missed"2 \skip8 "is"8 "that" "I" |
+        "(C)still"2 "miss" |
+        "(C)you"2 \skip2 |
+    }
+}

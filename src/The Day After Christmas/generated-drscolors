@@ -1,0 +1,77 @@
+drs = \new DrumVoice = "drsb" \new DrumVoice = "drsa" \drummode {
+    \context DrumVoice = "drsa" \voiceOne
+    \context DrumVoice = "drsb" \voiceTwo
+    \tripletFeel 8  {
+        hh4 hh hh hh |
+\mymark "Intro" #2
+        << { hho4 hh8 hh hho4 hh8 hh | } \context DrumVoice = "drsb" { bd2 bd | } >>
+        << { cymc1 | } \context DrumVoice = "drsb" { bd1 | } >>
+\mymark "Verse" #4
+        << { cymc4 hh8 hh hho4 hh8 hh | } \context DrumVoice = "drsb" { bd2 bd | } >>
+        << { hho4 hh8 hh hho4 hh8 hh | } \context DrumVoice = "drsb" { bd2 bd | } >>
+        << { hho4 hh8 hh hho4 hh8 hh | } \context DrumVoice = "drsb" { bd2 bd | } >>
+        << { hho4 hh8 hh hho4 hh8 hh | } \context DrumVoice = "drsb" { bd2 bd | } >>
+        << { hho4 hh8 hh hho4 hh8 hh | } \context DrumVoice = "drsb" { bd2 bd | } >>
+        << { cymc4 hh8 hh hho4 hh8 hh | } \context DrumVoice = "drsb" { bd2 bd | } >>
+        << { hho4 hh8 hh hho4 hh8 hh | } \context DrumVoice = "drsb" { bd2 bd | } >>
+        << { hho4 hh8 hh hho4 hh8 hh | } \context DrumVoice = "drsb" { bd2 bd | } >>
+        << { hho4 hh8 hh hho4 hh8 hh | } \context DrumVoice = "drsb" { bd2 bd | } >>
+        << { hho4 hh8 hh hho4 hh8 hh | } \context DrumVoice = "drsb" { bd2 bd | } >>
+        << { cymc4 hh8 hh hho4 hh8 hh | } \context DrumVoice = "drsb" { bd2 bd | } >>
+        << { hho4 hh8 hh hho4 hh8 hh | } \context DrumVoice = "drsb" { bd2 bd | } >>
+        << { hho4 hh8 hh hho4 hh8 hh | } \context DrumVoice = "drsb" { bd2 bd | } >>
+        << { hho4 hh8 hh hho4 hh8 hh | } \context DrumVoice = "drsb" { bd2 bd | } >>
+        << { hho4 hh8 hh hho4 hh8 hh | } \context DrumVoice = "drsb" { bd2 bd | } >>
+        << { cymc4 hh8 hh hho4 hh8 hh | } \context DrumVoice = "drsb" { bd2 bd | } >>
+        << { hho4 hh8 hh hho4 hh8 hh | } \context DrumVoice = "drsb" { bd2 bd | } >>
+        << { hho4 hh8 hh hho4 hh8 hh | } \context DrumVoice = "drsb" { bd2 bd | } >>
+        << { hho4 hh8 hh hho4 hh8 hh | } \context DrumVoice = "drsb" { bd2 bd | } >>
+        << { hho4 hh8 hh hho4 hh8 hh | } \context DrumVoice = "drsb" { bd2 bd | } >>
+\mymark "Pre-Chorus" #24
+        << { hho4 hh8 hh hho4 hho | } \context DrumVoice = "drsb" { bd2 bd | } >>
+        << { hho1 | } \context DrumVoice = "drsb" { bd1 | } >>
+\mymark "Chorus" #26
+        << { cymc4 hho hho hho | } \context DrumVoice = "drsb" { bd2 bd | } >>
+        << { hho4 hho hho hho | } \context DrumVoice = "drsb" { bd2 bd | } >>
+        << { cymc4 hho cymc hho | } \context DrumVoice = "drsb" { bd2 bd | } >>
+        << { cymc4 hho hho hho | } \context DrumVoice = "drsb" { bd2 bd | } >>
+        << { cymc4 hho hho hho | } \context DrumVoice = "drsb" { bd2 bd | } >>
+        << { hho4 hho hho hho | } \context DrumVoice = "drsb" { bd2 bd | } >>
+        << { cymc4 hho cymc hho | } \context DrumVoice = "drsb" { bd2 bd | } >>
+        << { cymc1 | } \context DrumVoice = "drsb" { bd1 | } >>
+        << { hho4 hh8 hh hho4 hh8 hh | } \context DrumVoice = "drsb" { bd2 bd | } >>
+        << { cymc1 | } \context DrumVoice = "drsb" { bd1 | } >>
+\mymark "Verse" #36
+        << { cymc4 hh8 hh hho4 hh8 hh | } \context DrumVoice = "drsb" { bd2 bd | } >>
+        << { hho4 hh8 hh hho4 hh8 hh | } \context DrumVoice = "drsb" { bd2 bd | } >>
+        << { hho4 hh8 hh hho4 hh8 hh | } \context DrumVoice = "drsb" { bd2 bd | } >>
+        << { hho4 hh8 hh hho4 hh8 hh | } \context DrumVoice = "drsb" { bd2 bd | } >>
+        << { hho4 hh8 hh hho4 hh8 hh | } \context DrumVoice = "drsb" { bd2 bd | } >>
+        << { cymc4 hh8 hh hho4 hh8 hh | } \context DrumVoice = "drsb" { bd2 bd | } >>
+        << { hho4 hh8 hh hho4 hh8 hh | } \context DrumVoice = "drsb" { bd2 bd | } >>
+        << { hho4 hh8 hh hho4 hh8 hh | } \context DrumVoice = "drsb" { bd2 bd | } >>
+        << { hho4 hh8 hh hho4 hh8 hh | } \context DrumVoice = "drsb" { bd2 bd | } >>
+        << { hho4 hh8 hh hho4 hh8 hh | } \context DrumVoice = "drsb" { bd2 bd | } >>
+\mymark "Pre-Chorus" #46
+        << { hho4 hh8 hh hho4 hho | } \context DrumVoice = "drsb" { bd2 bd | } >>
+        << { hho1 | } \context DrumVoice = "drsb" { bd1 | } >>
+\mymark "Chorus" #48
+        << { cymc4 hho hho hho | } \context DrumVoice = "drsb" { bd2 bd | } >>
+        << { hho4 hho hho hho | } \context DrumVoice = "drsb" { bd2 bd | } >>
+        << { cymc4 hho cymc hho | } \context DrumVoice = "drsb" { bd2 bd | } >>
+        << { cymc4 hho hho hho | } \context DrumVoice = "drsb" { bd2 bd | } >>
+        << { cymc4 hho hho hho | } \context DrumVoice = "drsb" { bd2 bd | } >>
+        << { hho4 hho hho hho | } \context DrumVoice = "drsb" { bd2 bd | } >>
+        << { cymc4 hho cymc hho | } \context DrumVoice = "drsb" { bd2 bd | } >>
+        << { cymc4 hho hho hho | } \context DrumVoice = "drsb" { bd2 bd | } >>
+\mymark "Outro" #56
+        << { cymc4 hho hho hho | } \context DrumVoice = "drsb" { bd2 bd | } >>
+        << { hho4 hho hho hho | } \context DrumVoice = "drsb" { bd2 bd | } >>
+        << { cymc4 hho cymc hho | } \context DrumVoice = "drsb" { bd2 bd | } >>
+        << { cymc4 hho hho hho | } \context DrumVoice = "drsb" { bd2 bd | } >>
+        << { cymc4 hho hho hho | } \context DrumVoice = "drsb" { bd2 bd | } >>
+        << { hho4 hho hho hho | } \context DrumVoice = "drsb" { bd2 bd | } >>
+        << { cymc4 hho cymc hho | } \context DrumVoice = "drsb" { bd2 bd | } >>
+        << { cymc1 | } \context DrumVoice = "drsb" { bd1 | } >>
+    }
+}
